@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "400": {
+   "none": 47,
+   "periph": 29,
+   "haze": 91,
+   "vao": 4
+  },
+  "2500": {
+   "periph": 15,
+   "haze": 55,
+   "none": 19,
+   "vao": 2
+  }
+ },
+ "haze_share_stable": 0.2649682588170955
+}
